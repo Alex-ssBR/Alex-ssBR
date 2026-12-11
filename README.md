@@ -1,103 +1,115 @@
 
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:123B5D,100:0077B6&text=Alex%20Silva%20Santos&fontColor=FFFFFF&fontSize=42&fontAlignY=45&desc=Software%20Development%20%7C%20Python%20%7C%20Artificial%20Intelligence&descAlignY=65&descSize=15" width="100%" />
+
+  <h3>IT Management Graduate | Python Developer | AI Trainer</h3>
+
+  <p>
+    <a href="https://www.linkedin.com/in/alex-silva-santos-93b805282/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Brazil-009739?style=for-the-badge&logo=googlemaps&logoColor=white" />
+    <img src="https://img.shields.io/badge/Focus-Technology-6C63FF?style=for-the-badge" />
+  </p>
+
+</div>
+
+---
+
+## About Me
+
+I'm **Alex Silva Santos**, a graduate in **Information Technology Management from FATEC**, passionate about software engineering, artificial intelligence, and technology-driven solutions.
+
+I have professional experience in **AI training and evaluation at Outlier AI**, software testing through **Testlio**, and IT support and system implementation at **Santa Isabel City Hall**.
+
+My technical background includes Python development, backend systems, web applications, APIs, databases, and software quality assurance.
+
+I enjoy solving complex problems, exploring emerging technologies, and building practical solutions that make a difference.
+
+---
+
+## Professional Experience
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Artificial Intelligence</h3>
+      <strong>Outlier AI — AI Trainer & Specialist</strong>
+      <p>Evaluating AI-generated responses, identifying inaccuracies, analyzing technical content, and applying programming logic and prompt engineering.</p>
+    </td>
+    <td width="50%">
+      <h3>Software Quality</h3>
+      <strong>Testlio — Software Testing</strong>
+      <p>Software testing, identifying issues, analyzing application behavior, and contributing to software quality.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3>IT & Software Development</h3>
+      <strong>Santa Isabel City Hall — IT Support</strong>
+      <p>Technical support, hardware and software maintenance, troubleshooting, and participation in the implementation of an IT project.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+### Programming Languages
+<div>
+  <img src="https://skillicons.dev/icons?i=python,javascript,php,cs,java" />
+</div>
+
+### Frontend Development
+<div>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</div>
+
+### Backend & Databases
+<div>
+  <img src="https://skillicons.dev/icons?i=flask,django,mysql,postgres,sqlite" />
+</div>
+
+### Tools & Environments
+<div>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,windows,vscode" />
+</div>
+
+---
+
 ## Featured Projects
 
-Systems and applications developed across software engineering, web development, automation, sustainability, and process management.
-
-### 1. Case Control — IT Santa Isabel
-**Real-World Deployment | 2025**
-
-Corporate system for managing IT support tickets, assets, and maintenance requests. Implemented and used by the IT Department of Santa Isabel City Hall.
-
-**Technologies:** Python, Django, SQL, PDF Reports.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/sistemacontroledecasos.png)
+| Project | Description | Technologies |
+|---|---|---|
+| **SGTS** | Sustainable recycling management system. | Python, Web Development |
+| **IT Support Management System** | Management of technical support requests and maintenance workflows. | Python, Django, SQL |
+| **Library Management System** | Web application for organizing library collections. | Python, Django, SQLite |
+| **Real-Time Libras Communication System** | AI-based communication system using Brazilian Sign Language. | Python, OpenCV, MediaPipe, TensorFlow |
 
 ---
 
-### 2. Real-Time Libras Communication System
-**Artificial Intelligence / Computer Vision | 2026**
+## Areas of Interest
 
-Participated in the development of a web application that recognizes Brazilian Sign Language (Libras) gestures through a camera and converts them into text and audio, supporting communication between deaf and hearing people.
-
-**Technologies:** Python, Flask, MediaPipe, TensorFlow, LSTM.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/TradutorDeLibras.png)
-
----
-
-### 3. School Library Control System
-**Management System | 2026**
-
-A system for managing school collections, book loans, and renewals, featuring role-based access and user responsibility scoring.
-
-**Technologies:** Python, Flask, MySQL, UX/UI.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/BibliotecaPira2.png)
+- Software Engineering & Backend Development
+- Python Development & API Integration
+- Artificial Intelligence & AI Training
+- Software Quality Assurance
+- Cloud Computing & Automation
 
 ---
 
-### 4. Itaquaquecetuba Ecological Park Platform
-**Academic / Government Technology | 2024**
+## Let's Connect
 
-Institutional website and administration system for visitor scheduling and environmental education. Developed for Itaquaquecetuba City Hall, involving infrastructure management and agile coordination.
+I'm always interested in learning, collaborating, and contributing to meaningful technology projects.
 
-**Technologies:** PHP, MySQL, Networking, Agile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/alex-silva-santos-93b805282/">
+    <img src="https://img.shields.io/badge/LinkedIn-Alex%20Silva%20Santos-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
-[View Project](https://alex-ssbr.github.io/portfolio-it/parqueecologico.jpeg)
-
----
-
-### 5. SENAI Library Management System
-**Web Application | 2024**
-
-Library collection management platform developed with Python and Django ORM, designed to organize and manage library resources.
-
-**Technologies:** Python, Django, SQLite.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/senaibiblioteca.png)
-
----
-
-### 6. School Integration Platform
-**Web Portal | 2024**
-
-A web portal with dedicated profiles for parents, students, and teachers, supporting communication and information sharing within the school environment.
-
-**Technologies:** C#, ASP.NET, SQL Server.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/sistemadeintegra%C3%A7%C3%A3oescolar%20.jpeg)
-
----
-
-### 7. Sustainable School Recycling
-**Gamification / Sustainability | 2024**
-
-A gamification system designed to encourage sustainable practices in schools through recycling activities and classroom rankings.
-
-**Technologies:** Frontend Development, JavaScript.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/sistemadereciclagemescolarsustent%C3%A1vel.png)
-
----
-
-### 8. ECOCREDITS (SGTS)
-**Social Impact / Sustainability | 2024**
-
-A sustainable recycling management system focused on promoting waste exchange, environmental awareness, and the social inclusion of waste pickers.
-
-**Technologies:** Frontend Development, JavaScript.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/sistemadereciclagem.png)
-
----
-
-### 9. Panco Business Process Modeling (BPMN)
-**Business Process Management | 2024**
-
-Modeling and analysis of corporate processes using BPMN notation, focusing on understanding workflows and identifying opportunities for process optimization.
-
-**Technologies:** BPMN, Business Process Modeling.
-
-[View Project](https://alex-ssbr.github.io/portfolio-it/panco.png)
-
----
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,100:0D1117&height=100&section=footer" width="100%" />
+</div>

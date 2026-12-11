@@ -1,115 +1,23 @@
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:123B5D,100:0077B6&text=Alex%20Silva%20Santos&fontColor=FFFFFF&fontSize=42&fontAlignY=45&desc=Software%20Development%20%7C%20Python%20%7C%20Artificial%20Intelligence&descAlignY=65&descSize=15" width="100%" />
+  <!-- Banner com efeito animado "twinkling" (estrelas/brilho suave) em fundo escuro -->
+  <img src="https://capsule-render.vercel.app/api?type=twinkling&height=230&color=0:05080F,50:0B192C,100:1E3E62&text=Alex%20Silva%20Santos&fontColor=E0F2FE&fontSize=44&fontAlignY=42&animation=twinkling&desc=Software%20Development%20%E2%80%A2%20Python%20%E2%80%A2%20Artificial%20Intelligence&descAlignY=64&descSize=16" width="100%" />
 
-  <h3>IT Management Graduate | Python Developer | AI Trainer</h3>
+  <!-- Subtítulo interativo (efeito digitação) que complementa o banner sem repetir -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=IT+Management+Graduate+%F0%9F%8E%93;Building+scalable+solutions+with+Python+%F0%9F%90%8D;AI+Trainer+%26+LLM+Optimization+%E2%9C%A8" alt="Typing SVG" />
+  </a>
 
+  <br/>
+
+  <!-- Badges apenas com informações novas e úteis -->
   <p>
-    <a href="https://www.linkedin.com/in/alex-silva-santos-93b805282/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <a href="https://www.linkedin.com/in/alex-silva-santos-93b805282/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
-    <img src="https://img.shields.io/badge/Location-Brazil-009739?style=for-the-badge&logo=googlemaps&logoColor=white" />
-    <img src="https://img.shields.io/badge/Focus-Technology-6C63FF?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Brazil-0B192C?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" />
   </p>
 
 </div>
 
 ---
-
-## About Me
-
-I'm **Alex Silva Santos**, a graduate in **Information Technology Management from FATEC**, passionate about software engineering, artificial intelligence, and technology-driven solutions.
-
-I have professional experience in **AI training and evaluation at Outlier AI**, software testing through **Testlio**, and IT support and system implementation at **Santa Isabel City Hall**.
-
-My technical background includes Python development, backend systems, web applications, APIs, databases, and software quality assurance.
-
-I enjoy solving complex problems, exploring emerging technologies, and building practical solutions that make a difference.
-
----
-
-## Professional Experience
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Artificial Intelligence</h3>
-      <strong>Outlier AI — AI Trainer & Specialist</strong>
-      <p>Evaluating AI-generated responses, identifying inaccuracies, analyzing technical content, and applying programming logic and prompt engineering.</p>
-    </td>
-    <td width="50%">
-      <h3>Software Quality</h3>
-      <strong>Testlio — Software Testing</strong>
-      <p>Software testing, identifying issues, analyzing application behavior, and contributing to software quality.</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h3>IT & Software Development</h3>
-      <strong>Santa Isabel City Hall — IT Support</strong>
-      <p>Technical support, hardware and software maintenance, troubleshooting, and participation in the implementation of an IT project.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Tech Stack
-
-### Programming Languages
-<div>
-  <img src="https://skillicons.dev/icons?i=python,javascript,php,cs,java" />
-</div>
-
-### Frontend Development
-<div>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite" />
-</div>
-
-### Backend & Databases
-<div>
-  <img src="https://skillicons.dev/icons?i=flask,django,mysql,postgres,sqlite" />
-</div>
-
-### Tools & Environments
-<div>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,windows,vscode" />
-</div>
-
----
-
-## Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| **SGTS** | Sustainable recycling management system. | Python, Web Development |
-| **IT Support Management System** | Management of technical support requests and maintenance workflows. | Python, Django, SQL |
-| **Library Management System** | Web application for organizing library collections. | Python, Django, SQLite |
-| **Real-Time Libras Communication System** | AI-based communication system using Brazilian Sign Language. | Python, OpenCV, MediaPipe, TensorFlow |
-
----
-
-## Areas of Interest
-
-- Software Engineering & Backend Development
-- Python Development & API Integration
-- Artificial Intelligence & AI Training
-- Software Quality Assurance
-- Cloud Computing & Automation
-
----
-
-## Let's Connect
-
-I'm always interested in learning, collaborating, and contributing to meaningful technology projects.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/alex-silva-santos-93b805282/">
-    <img src="https://img.shields.io/badge/LinkedIn-Alex%20Silva%20Santos-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,100:0D1117&height=100&section=footer" width="100%" />
-</div>
